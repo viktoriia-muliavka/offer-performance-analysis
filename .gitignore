@@ -1,0 +1,12 @@
+# raw datasets
+data/Clicks.csv
+data/Postbacks.csv
+data/Offers.csv
+data/Source.csv
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+
+# system
+.DS_Store
